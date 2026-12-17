@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet the happy pups and regular clients who walk with Pooches on the Mooch.">
+    <title>The Gang - Pooches on the Mooch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo-container">
+            <img src="logo.png" alt="Pooches on the Mooch">
+            <span class="logo-text">Pooches on the Mooch</span>
+        </a>
+        <button class="menu-toggle" aria-label="Toggle Navigation">
+            <span></span><span></span><span></span>
+        </button>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="gang.html" class="active">The Gang</a>
+            <a href="contact.html" class="nav-cta">Book a Walk</a>
+        </nav>
+    </header>
+
+    <!-- SECTION: HORIZONTAL GANG PROFILES -->
+    <main class="section">
+        <div class="container">
+            <div class="section-head-split">
+                <div>
+                    <span class="review-badge">#1</span>
+                    <h2 class="section-title">Meet The Gang</h2>
+                    <p class="section-subtitle">Some of our regular furry clients out having the time of their lives on our daily walks!</p>
+                </div>
+            </div>
+
+            <div class="gang-list">
+                <div class="gang-row">
+                    <img src="images/buster.jpg" alt="Buster">
+                    <div class="gang-row-body">
+                        <span class="review-badge">#2</span>
+                        <h3>Buster</h3>
+                        <div class="gang-breed">Golden Retriever</div>
+                        <p>Professional stick collector, expert at finding muddy puddles, and absolute master of zoomies.</p>
+                    </div>
+                </div>
+
+                <div class="gang-row">
+                    <img src="images/luna.jpg" alt="Luna">
+                    <div class="gang-row-body">
+                        <span class="review-badge">#3</span>
+                        <h3>Luna</h3>
+                        <div class="gang-breed">Cockapoo</div>
+                        <p>High-energy social butterfly who loves greeting every dog she meets on the trail with a wagging tail.</p>
+                    </div>
+                </div>
+
+                <div class="gang-row">
+                    <img src="images/max.jpg" alt="Max">
+                    <div class="gang-row-body">
+                        <span class="review-badge">#4</span>
+                        <h3>Max</h3>
+                        <div class="gang-breed">Border Collie</div>
+                        <p>Incredible agility champion who never tires out of playing fetch and keeping the group moving.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <span class="review-badge">#5</span>
+        <p>&copy; 2026 Pooches on the Mooch. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+        <p><a href="javascript:void(0);" onclick="toggleReviewMode()" class="admin-link">⚙️ Admin Review</a></p>
+    </footer>
+
+    <a href="../index.html" class="template-switcher-pill">← All Templates</a>
+
+</body>
+</html>
