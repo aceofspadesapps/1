@@ -712,8 +712,37 @@ body.review-mode .review-badge {
 }
 
 @media (max-width: 768px) {
+    .top-bar {
+        font-size: 0.72rem;
+        padding: 7px 12px;
+    }
+
+    header {
+        padding: 12px 16px;
+        gap: 12px;
+    }
+
+    .logo-container {
+        gap: 8px;
+        min-width: 0;
+    }
+
+    .logo-container img {
+        width: 34px;
+        height: 34px;
+        flex-shrink: 0;
+    }
+
+    .logo-text {
+        font-size: 1.02rem;
+        white-space: nowrap;
+    }
+
     .menu-toggle {
         display: flex;
+        flex-shrink: 0;
+        width: 24px;
+        height: 18px;
     }
 
     nav {
@@ -742,6 +771,49 @@ body.review-mode .review-badge {
 
     .nav-cta {
         text-align: center;
+    }
+
+    /* Mobile-only scaled-down Hero (keeps exact PC look, just smaller) */
+    .hero-editorial {
+        padding: 26px 16px 36px;
+    }
+
+    .hero-inner {
+        gap: 22px;
+    }
+
+    .eyebrow {
+        font-size: 0.68rem;
+        padding: 5px 11px;
+        margin-bottom: 12px;
+    }
+
+    .hero-editorial h1 {
+        font-size: 1.75rem;
+        margin-bottom: 10px;
+    }
+
+    .hero-editorial p {
+        font-size: 0.94rem;
+        margin-bottom: 18px;
+    }
+
+    .hero-actions {
+        gap: 8px;
+    }
+
+    .hero-actions .btn {
+        padding: 9px 14px;
+        font-size: 0.82rem;
+    }
+
+    .hero-frame {
+        padding: 7px;
+        border-radius: 16px;
+    }
+
+    .hero-frame img {
+        border-radius: 11px;
     }
 
     .story-card,
